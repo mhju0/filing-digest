@@ -1,5 +1,7 @@
 # Filing Digest
 
+> **Archived.** This project is no longer developed. It was replaced by [Filing Footnote](https://github.com/mhju0/filing-footnote).
+
 An iPhone app for exploring Korean and US company filings, with financial figures and links to the originals.
 
 **[Recorded walkthrough](https://mhju0.github.io/filing-digest/)** · [한국어](https://mhju0.github.io/filing-digest/?lang=ko) · [English](https://mhju0.github.io/filing-digest/?lang=en) · [Filing Agent](https://github.com/mhju0/filing-agent)
